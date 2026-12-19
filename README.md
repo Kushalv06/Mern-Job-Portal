@@ -2,6 +2,8 @@
 
 A full-stack job board built with MongoDB, Express, React, and Node.js. It has separate portals and session-based authentication for **organizations** posting roles and **job seekers** browsing and applying to them.
 
+**Live Demo:** https://mern-job-portal-olive-eta.vercel.app/ *(first request after idle may take ~20–30 seconds while the free-tier backend wakes up)*
+
 ## What It Does
 
 **Organizations**
@@ -138,3 +140,7 @@ All routes are mounted under `/api`.
 
 - **Frontend (Vercel):** `client/vercel.json` rewrites routes to `/index.html` for React Router. Set `VITE_API_URL` to your deployed backend URL.
 - **Backend (Render / Node host):** `server/server.js` sets `trust proxy` to `1` and switches session cookies to `secure: true` and `sameSite: "none"` when `NODE_ENV=production`. Set `CLIENT_URL` to your deployed frontend origin so CORS and cookies work across domains.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
